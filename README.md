@@ -1,8 +1,8 @@
 # 🏮 Lanternfall — a roguelike deckbuilder
 
-![make.fun](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600.svg)
-![rank](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/karmilanerila/lanternfall-deckbuilder/rank.svg)
-![reward](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/karmilanerila/lanternfall-deckbuilder/reward.svg)
+[![make.fun · best-roguelike-deckbuilder-game-20261212-1600](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
+[![rank](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/karmilanerila/lanternfall-deckbuilder/rank.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
+[![reward](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/karmilanerila/lanternfall-deckbuilder/reward.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
 
 The harbor drowned, the fog learned your name, and every card you burn lights
 one more room of the road home. **Lanternfall** is a complete roguelike
